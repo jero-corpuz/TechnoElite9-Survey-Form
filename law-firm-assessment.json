@@ -1,0 +1,692 @@
+{
+    "format": "elite9_form_json",
+    "version": "1.0",
+    "exported_at": "2026-05-08 06:28:00",
+    "form": {
+        "title": "Law Firm Assessment",
+        "industry_type": "Law Firm",
+        "start_date": "",
+        "end_date": "",
+        "questions": [
+            {
+                "question": "Welcome to the Elite 9 Law Firm Leadership Engine\r\nThank you for participating in this important initiative. Your firm has partnered with Elite 9 Talent Solutions to utilize the Elite 9 Law Firm Leadership Engine, a confidential assessment platform designed to strengthen leadership effectiveness, improve workplace culture, support retention, and enhance firm performance.\r\nThis platform includes two key components:\r\nOrganizational Climate Survey\r\nThe Climate Survey gathers feedback regarding firm culture, communication, leadership effectiveness, workload management, collaboration, engagement, professional development, and overall workplace health. Your responses help leadership understand strengths, identify opportunities, and make informed decisions that improve the employee experience and firm performance.\r\nLeadership 360 Reports\r\nThe system also includes Leadership 360 Assessments for designated leaders such as partners, practice group leaders, administrators, and managers. These reports gather confidential feedback from multiple perspectives including self, supervisors, peers, and direct reports. The purpose is leadership growth, self-awareness, and targeted development.\r\nConfidentiality\r\n\u2022 Survey responses are reported in aggregate form.\r\n\u2022 Individual identities are not disclosed in climate reporting.\r\n\u2022 360 responses are combined with other raters and are never attributed to one person.\r\n\u2022 Results are used for development and organizational improvement.\r\nWhy Your Voice Matters\r\nHonest feedback helps the firm strengthen communication, trust, leadership, workload management, morale, and long-term success.\r\nThank you for your participation.\r\n\r\nWith Honor, \r\nDr. Christopher J. Thomas, Ed.D\r\nCEO, Elite 9 Talent Solutions",
+                "domain": "",
+                "type": "wysiwyg",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Firm leadership demonstrates integrity.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders make decisions in the best interest of the firm and its people.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I trust firm leadership to address important issues.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders communicate transparently when possible.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leadership is visible and engaged.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Important updates are communicated promptly.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leadership communicates decisions clearly.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Expectations are clear in my role.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Concerns can be raised without fear.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Information flows effectively across the firm.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Workloads are distributed fairly.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Staffing support is adequate for client demands.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Deadlines are managed realistically.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I have resources needed to do quality work.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders respond appropriately during peak workload periods.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "High performance standards are maintained.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Poor performance is addressed appropriately.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Expectations are consistent across teams.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders model accountability.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Strong work is recognized fairly.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I feel valued by this firm.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I would recommend this firm as a workplace.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I intend to remain with this firm over the next year.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Employees are motivated to perform well.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Morale is positive in my area.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "The firm supports professional growth.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I receive useful feedback on performance.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Mentorship opportunities are available.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Career advancement pathways are clear.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Learning and development are valued here.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Practice groups collaborate effectively.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Colleagues treat one another respectfully.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Cross-functional teamwork is strong.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Conflict is handled professionally.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Teamwork is valued by the firm.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "My supervisor manages effectively.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders make sound decisions.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Managers support employee success.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Problems are addressed effectively.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders communicate expectations clearly.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I feel psychologically safe speaking up.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Stress is managed reasonably well.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This is a healthy workplace culture.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "The firm values employee well-being.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Overall, the firm is functioning effectively.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Part 2: 360 Leadership Assessment\r\nUse for:\r\n\u2022 Partners\r\n\u2022 Managing Attorneys\r\n\u2022 Practice Group Chairs\r\n\u2022 Firm Administrators\r\nRaters:\r\n\u2022 Self\r\n\u2022 Supervisor\r\n\u2022 Peers\r\n\u2022 Direct Report",
+                "domain": "",
+                "type": "wysiwyg",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader demonstrates integrity.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader follows through on commitments.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader earns trust through actions.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader handles sensitive matters professionally.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader is respected within the firm.",
+                "domain": "Leadership Trust & Transparency",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader communicates clearly.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader explains decisions effectively.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader listens to differing viewpoints.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader addresses concerns directly and professionally.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader keeps stakeholders appropriately informed.",
+                "domain": "Communication & Decision Clarity",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader prioritizes client service excellence.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader maintains high professional standards.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader manages client expectations effectively.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader remains composed under client pressure.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader strengthens client confidence in the firm.",
+                "domain": "Workload Management & Resource Support",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader sets clear expectations.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader addresses underperformance appropriately.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader recognizes strong contributions fairly.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader holds self accountable.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader drives high standards consistently.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader develops junior talent effectively.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader provides useful coaching and feedback.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader supports career growth of others.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader creates learning opportunities.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader contributes positively to retention.",
+                "domain": "Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader thinks strategically.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader contributes to growth of the firm.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader makes sound business decisions.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader balances legal quality with business needs.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader helps position the firm for future success.",
+                "domain": "Professional Development & Growth",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader promotes teamwork.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader works effectively across practice groups.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader manages conflict professionally.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader strengthens firm culture.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader treats others respectfully.",
+                "domain": "Collaboration & Practice Group Cohesion",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader manages priorities effectively.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader uses resources wisely.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader improves efficiency when possible.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader handles problems decisively.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader executes responsibilities reliably.",
+                "domain": "Leadership Capability & Manager Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader manages pressure appropriately.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader supports sustainable workloads when possible.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader promotes professionalism without unnecessary stress.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader contributes to a healthy work environment.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader models resilience and steadiness.",
+                "domain": "Workplace Climate & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "What are this leader's greatest strengths?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "What is the most important area for improvement?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "What should this leader continue doing?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "What should this leader stop doing?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Additional comments?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            }
+        ]
+    }
+}

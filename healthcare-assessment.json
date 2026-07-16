@@ -1,0 +1,692 @@
+{
+    "format": "elite9_form_json",
+    "version": "1.0",
+    "exported_at": "2026-05-08 06:45:00",
+    "form": {
+        "title": "Healthcare Assessment",
+        "industry_type": "Healthcare",
+        "start_date": "",
+        "end_date": "",
+        "questions": [
+            {
+                "question": "Welcome to the Elite 9 Leadership Engine\r\nThank you for participating in this important initiative. Your organization has partnered with Elite 9 Talent Solutions to utilize the Elite 9 Leadership Engine, a data-driven platform designed to strengthen leadership effectiveness, improve workplace culture, and support organizational success.\r\nThis system includes two key components:\r\nOrganizational Climate Survey\r\nThe Climate Survey gathers employee feedback regarding workplace culture, communication, leadership effectiveness, teamwork, accountability, engagement, and overall organizational health. Your responses help leadership better understand strengths, identify opportunities for improvement, and make informed decisions that positively impact employees and the organization.\r\nLeadership 360 Reports\r\nThe system also includes Leadership 360 Assessments for designated leaders. These reports gather confidential feedback from multiple perspectives such as self, supervisors, peers, and direct reports. The purpose is leadership growth, increased self-awareness, and targeted professional development.\r\nConfidentiality & Anonymity\r\nYour feedback is extremely valuable.\r\n\u2022 Climate Survey responses are reported in aggregate form and are not tied to your identity.\r\n\u2022 360 feedback is combined with responses from other raters and is never attributed to a specific individual.\r\n\u2022 Results are used for development, organizational improvement, and strategic decision-making.\r\nWhy Your Participation Matters\r\nHonest feedback creates meaningful change. Your input helps identify what is working well and where improvements can be made related to communication, trust, leadership, staffing support, morale, and organizational effectiveness.\r\nSurvey Instructions\r\n\u2022 Please answer each question honestly based on your experience.\r\n\u2022 There are no right or wrong answers.\r\n\u2022 Use the response scale that best reflects your perspective.\r\n\u2022 Complete all items whenever possible.\r\nThank You\r\nWe appreciate your time and participation. Your voice matters, and your feedback contributes directly to building a stronger organization and more effective leadership culture.\r\n\r\nWith Honor,\r\n\r\nDr. Christopher J. Thomas, Ed.D\r\nCEO, Elite 9 Talent Solutions",
+                "domain": "",
+                "type": "wysiwyg",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Senior leaders are visible and engaged with staff.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders make decisions in the best interest of patients and employees.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I trust leadership to address important issues.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders demonstrate integrity.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders respond appropriately during challenges.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Important updates are communicated in a timely manner.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Communication between departments is effective.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Staff receive clear expectations from leadership.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Concerns can be raised without fear.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders listen to frontline feedback.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Staffing levels generally support safe operations.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Workloads are distributed fairly.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Scheduling practices are reasonable.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders respond to staffing shortages effectively.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Resources are available to perform duties well.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Employees are held accountable consistently.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Poor performance is addressed appropriately.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Expectations are clear.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders model high standards.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Departments are expected to meet goals.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I feel valued by this organization.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I would recommend this organization as a workplace.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I intend to remain here over the next year.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Employees are motivated to do quality work.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Morale is positive in my work area.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leadership manages change effectively.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Staff ideas for improvement are welcomed.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "We adapt quickly when priorities shift.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Process improvement is encouraged.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "New initiatives are implemented thoughtfully.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Departments work well together.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Nurses, providers, and support staff collaborate effectively.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Conflict is handled professionally.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Teamwork is valued here.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "My immediate team supports one another.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "My supervisor communicates clearly.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "My supervisor supports my success.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Leaders make sound decisions.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Managers handle problems effectively.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Supervisors treat employees respectfully.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "I feel psychologically safe speaking up.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Workplace stress is managed reasonably well.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Safety concerns are taken seriously.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This is a healthy workplace culture.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Overall, this organization is functioning effectively.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "climate",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Part 2: 360 Leadership Assessment\r\nUse for:\r\n\u2022 Nurse Managers\r\n\u2022 Directors\r\n\u2022 Department Heads\r\n\u2022 Executives\r\n\u2022 Practice Managers\r\n\u2022 Clinical Supervisors\r\nRaters:\r\n\u2022 Self\r\n\u2022 Supervisor\r\n\u2022 Peers\r\n\u2022 Direct Report",
+                "domain": "",
+                "type": "wysiwyg",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader is visible and approachable.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader acts with integrity.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader follows through on commitments.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader earns trust through actions.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader remains steady during pressure.",
+                "domain": "Leadership Trust & Visibility",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader communicates clearly.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader shares important updates promptly.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader listens to staff concerns.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader explains decisions effectively.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader promotes open communication.",
+                "domain": "Communication & Information Flow",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader addresses staffing concerns appropriately.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader manages workload priorities effectively.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader advocates for needed resources.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader supports team scheduling realities.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader responds well during staffing strain.",
+                "domain": "Staffing Support & Workload Management",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader sets clear expectations.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader addresses poor performance fairly.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader maintains standards consistently.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader holds self accountable.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader recognizes strong performance.",
+                "domain": "Accountability & Performance Standards",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader motivates employees.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader helps people feel valued.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader improves morale.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader builds commitment to the team.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader positively influences retention.",
+                "domain": "Employee Engagement & Retention Risk",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader leads change effectively.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader supports innovation.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader adapts quickly when needed.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader explains new initiatives well.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader seeks better ways to operate.",
+                "domain": "Change Readiness & Innovation",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader promotes teamwork.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader works well across departments.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader manages conflict professionally.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader builds respectful relationships.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader strengthens collaboration.",
+                "domain": "Teamwork & Interdisciplinary Collaboration",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader makes sound decisions.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader develops staff effectively.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader solves problems well.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader manages priorities effectively.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader demonstrates leadership maturity.",
+                "domain": "Leadership Capability & Supervisor Effectiveness",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader promotes psychological safety.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader responds to safety concerns.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader helps reduce unnecessary stress.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader improves workplace culture.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "This leader contributes positively to patient-centered operations.",
+                "domain": "Workplace Climate, Safety & Well-Being",
+                "type": "likert",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Greatest strengths of this leader?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Most important area for growth?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "What should this leader continue doing?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "What should this leader stop doing?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            },
+            {
+                "question": "Additional comments?",
+                "domain": "",
+                "type": "text",
+                "part": "360",
+                "display_mode": "standalone"
+            }
+        ]
+    }
+}

@@ -1,0 +1,1135 @@
+/* ELITE 9 SYSTEM - FORM CSS */
+
+/* ==========================================================================
+   1. Variables & Base Reset
+   ========================================================================== */
+:root {
+    --e9-primary: #1a365d;
+    --e9-accent: #2b6cb0;
+    --e9-border: #e2e8f0;
+    --e9-bg-alt: #f8fafc;
+    --e9-text: #333;
+    --e9-error: #dc2626;
+    --e9-error-bg: #fef2f2;
+    --e9-error-border: #fecaca;
+    --e9-success: #15803d;
+    --e9-success-bg: #f0fdf4;
+    --e9-success-border: #bbf7d0;
+}
+
+.e9-form-wrapper { 
+    width: 100% !important; 
+    max-width: 1200px !important; 
+    margin: 0 auto !important; 
+    padding: 0 10px !important;
+    color: var(--e9-text); 
+    line-height: normal; 
+    text-align: left; 
+    display: block !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important; 
+}
+
+.e9-form-wrapper *, .e9-form-wrapper *:before, .e9-form-wrapper *:after {
+    box-sizing: border-box !important;
+}
+
+/* Force theme to stop adding huge vertical margins */
+.entry-content .e9-form-wrapper, 
+.post-content .e9-form-wrapper { 
+    margin-top: 0 !important; 
+    padding-top: 0 !important; 
+}
+
+.e9-hide { display: none !important; }
+
+/* Remove weird floating theme icons if possible */
+.e9-form-wrapper ~ .mouse-icon, 
+.e9-form-wrapper ~ .scroll-icon { display: none !important; }
+
+/* ==========================================================================
+   2. Layout & Typography
+   ========================================================================== */
+.e9-form-wrapper > h2 { 
+    display: none !important; /* Hide redundant Form title to reduce top gap */
+}
+
+.e9-step-pane { 
+    display: none; 
+    margin: 0 !important; 
+    padding: 0 !important; 
+}
+.e9-step-pane.active { display: block !important; }
+
+/* Domain Headers */
+.e9-domain-header { 
+    background: transparent !important; 
+    padding: 0 !important; 
+    border-radius: 0; 
+    margin: 0 0 15px 0 !important;
+    border: none !important; 
+}
+.e9-context-header { 
+    width: 100% !important; 
+}
+.e9-domain-title { 
+    font-size: 15px !important; 
+    font-weight: 700 !important; 
+    color: #1a202c; 
+    margin: 0 0 5px 0 !important; 
+}
+.e9-domain-part-title { 
+    font-size: 14px !important; 
+    text-transform: uppercase !important; 
+    letter-spacing: 1px !important; 
+    color: #64748b !important; 
+}
+.e9-domain-desc { 
+    font-size: 11px !important; 
+    color: #94a3b8; 
+    line-height: 1.2; 
+    margin: 0 !important; 
+}
+
+/* ==========================================================================
+   3. Notices & Authentication
+   ========================================================================== */
+.e9-notice-auth { 
+    padding: 20px; 
+    border: 1px solid var(--e9-border); 
+    border-radius: 4px; 
+    max-width: 600px; 
+    margin: 0 auto; 
+    text-align: center; 
+    background: #fff; 
+}
+.e9-notice-auth h3 { margin-top: 0; }
+.e9-notice-auth p { margin-bottom: 15px; color: #64748b; }
+.e9-login-btn { 
+    display: inline-block; 
+    text-decoration: none; 
+    padding: 10px 25px; 
+    background: var(--e9-primary); 
+    color: #fff; 
+    border-radius: 4px; 
+    font-weight: 600; 
+}
+
+.e9-notice-error { 
+    padding: 20px; 
+    border: 1px solid var(--e9-error-border); 
+    border-radius: 4px; 
+    max-width: 600px; 
+    margin: 0 auto; 
+    text-align: center; 
+    background: var(--e9-error-bg); 
+}
+.e9-error-title { color: var(--e9-error); font-weight: bold; margin: 0; }
+.e9-error-desc { color: #7f1d1d; margin-top: 5px; }
+
+/* ==========================================================================
+   Password Wall
+   ========================================================================== */
+.e9-password-wall-wrapper {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background: #0d0d0d !important;
+    z-index: 9999999 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 20px !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Universal box-sizing reset inside the wall */
+.e9-password-wall-wrapper *,
+.e9-password-wall-wrapper *::before,
+.e9-password-wall-wrapper *::after {
+    box-sizing: border-box !important;
+    line-height: 1 !important;
+}
+
+/* Branding row above the card */
+.e9-pw-brand {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 0 28px 0 !important;
+    padding: 0 !important;
+    gap: 14px !important;
+}
+.e9-pw-brand-icon {
+    flex-shrink: 0 !important;
+    width: 52px !important;
+    height: 52px !important;
+    background: #facc15 !important;
+    border-radius: 14px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.e9-pw-brand-icon svg {
+    display: block !important;
+    stroke: #111 !important;
+    color: #111 !important;
+    width: 26px !important;
+    height: 26px !important;
+}
+.e9-pw-brand-text {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+}
+.e9-pw-brand-text h1 {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #fff !important;
+    font-size: 21px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    line-height: 1 !important;
+}
+.e9-pw-brand-text p {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #6b7280 !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    line-height: 1 !important;
+}
+
+/* The main card */
+.e9-password-wall {
+    width: 100% !important;
+    max-width: 600px !important;
+    margin: 0 !important;
+    padding: 48px !important;
+    border-radius: 18px !important;
+    background: #1a1a1f !important;
+    color: #fff !important;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.6) !important;
+    height: auto !important;
+    min-height: 0 !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif !important;
+}
+
+/* Card header: title + subtitle */
+.e9-pw-header {
+    text-align: center !important;
+    margin: 0 0 24px 0 !important;
+    padding: 0 !important;
+}
+.e9-pw-header h2 {
+    display: block !important;
+    margin: 0 0 8px 0 !important;
+    padding: 0 !important;
+    color: #fff !important;
+    font-size: 24px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    line-height: 1.2 !important;
+}
+.e9-pw-header p {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #6b7280 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+}
+
+/* Role badge */
+.e9-pw-role-box {
+    border: 1px solid #facc15 !important;
+    background: rgba(250, 204, 21, 0.06) !important;
+    border-radius: 12px !important;
+    padding: 18px 24px !important;
+    text-align: center !important;
+    margin: 0 0 28px 0 !important;
+}
+.e9-pw-role-box strong {
+    display: block !important;
+    margin: 0 0 6px 0 !important;
+    padding: 0 !important;
+    color: #facc15 !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    line-height: 1.2 !important;
+}
+.e9-pw-role-box span {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #6b7280 !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+}
+
+/* Error message */
+.e9-pw-error {
+    display: block !important;
+    margin: 0 0 16px 0 !important;
+    padding: 0 !important;
+    color: #f87171 !important;
+    font-size: 13px !important;
+    text-align: center !important;
+    line-height: 1.4 !important;
+}
+
+/* The form itself */
+.e9-pw-form {
+    margin: 0 0 24px 0 !important;
+    padding: 0 !important;
+}
+.e9-pw-label {
+    display: block !important;
+    margin: 0 0 10px 0 !important;
+    padding: 0 !important;
+    color: #9ca3af !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    line-height: 1 !important;
+}
+.e9-pw-input {
+    display: block !important;
+    width: 100% !important;
+    padding: 15px 18px !important;
+    margin: 0 0 16px 0 !important;
+    border: 1px solid #2e2e35 !important;
+    border-radius: 10px !important;
+    font-size: 15px !important;
+    background: #26262d !important;
+    color: #fff !important;
+    outline: none !important;
+    line-height: 1.4 !important;
+    transition: border-color 0.2s ease !important;
+}
+.e9-pw-input::placeholder {
+    color: #4b5563 !important;
+}
+.e9-pw-input:focus {
+    border-color: #facc15 !important;
+    box-shadow: 0 0 0 3px rgba(250,204,21,0.12) !important;
+}
+.e9-pw-btn {
+    display: block !important;
+    width: 100% !important;
+    padding: 15px !important;
+    margin: 0 !important;
+    background: #facc15 !important;
+    color: #000 !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase !important;
+    cursor: pointer !important;
+    line-height: 1 !important;
+    transition: background 0.2s ease !important;
+}
+.e9-pw-btn:hover {
+    background: #f59e0b !important;
+}
+
+/* Footer */
+.e9-pw-footer {
+    text-align: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.e9-pw-footer p {
+    display: block !important;
+    margin: 0 0 6px 0 !important;
+    padding: 0 !important;
+    color: #6b7280 !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+}
+.e9-pw-footer p:last-child {
+    margin-bottom: 0 !important;
+}
+.e9-dot {
+    display: inline-block !important;
+    width: 7px !important;
+    height: 7px !important;
+    background: #facc15 !important;
+    border-radius: 50% !important;
+    margin-right: 5px !important;
+    vertical-align: middle !important;
+}
+
+/* ==========================================================================
+   4. Success Message & Reports
+   ========================================================================== */
+.e9-success-box {
+    color: #1a365d; 
+    padding: 30px 0; 
+    text-align: center; 
+}
+.e9-success-box h3 {
+    margin: 0 0 15px 0; 
+    font-size: 24px; 
+    color: #15803d; 
+}
+.e9-success-box p {
+    margin: 0 0 20px 0; 
+    font-size: 16px; 
+    color: #475569;
+}
+.e9-success-box-edit-link {
+    display: inline-block; 
+    font-weight: 600; 
+    color: var(--e9-accent); 
+    text-decoration: underline; 
+}
+.e9-report-links-container {
+    margin-top: 30px; 
+    padding-top: 30px; 
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.e9-report-links-title {
+    margin: 0; 
+    font-size: 16px; 
+    color: #475569; 
+}
+.e9-report-btn-wrapper {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.e9-report-btn {
+    display: inline-flex !important; 
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px 24px !important; 
+    background: #1a365d !important; 
+    color: #ffffff !important; 
+    border-radius: 6px !important; 
+    text-decoration: none !important; 
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+    transition: all 0.2s ease !important;
+}
+.e9-report-btn:hover {
+    background: var(--e9-accent) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* ==========================================================================
+   5. Form Fields & Participant Context
+   ========================================================================== */
+.e9-participant-info { 
+    display: flex !important; 
+    flex-direction: column !important; 
+    gap: 10px !important; 
+    background: #fff; 
+    padding: 20px !important; 
+    border: 1px solid var(--e9-border); 
+    border-radius: 4px; 
+    margin-bottom: 20px !important; 
+    box-sizing: border-box !important;
+    width: 100% !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+}
+.e9-info-field { 
+    display: flex !important; 
+    flex-direction: column !important; 
+    width: 100% !important;
+    margin: 0 !important;
+}
+.e9-info-field label { 
+    font-weight: 700 !important; 
+    color: #64748b !important; 
+    font-size: 10px !important; 
+    text-transform: uppercase !important; 
+    margin-bottom: 4px !important; 
+}
+.e9-info-field input, .e9-info-field select { 
+    padding: 6px 10px !important; 
+    border: 1px solid #cbd5e0 !important; 
+    border-radius: 4px !important; 
+    font-size: 13px !important; 
+    width: 100% !important; 
+    height: 32px !important; 
+    background: #fff !important; 
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    color: #333 !important;
+}
+
+/* ==========================================================================
+   6. Matrix Table & Questions Grid
+   ========================================================================== */
+.e9-matrix-wrap { 
+    border: 1px solid var(--e9-border); 
+    border-radius: 4px; 
+    background: #fff; 
+    width: 100% !important;
+    overflow: hidden;
+}
+.e9-matrix-header { 
+    display: flex; 
+    background: #fff; 
+    border-bottom: 2px solid var(--e9-border); 
+    font-weight: 700; 
+    font-size: 9px; 
+    text-transform: uppercase; 
+    color: #94a3b8; 
+}
+.e9-q-col { 
+    flex: 5; 
+    padding: 10px 15px; 
+    font-size: 13px; 
+    font-weight: 500; 
+    border-right: 1px solid #f1f5f9; 
+    line-height: 1.4; 
+}
+.e9-q-col-text { 
+    width: 100% !important; 
+    flex: none !important; 
+    border-right: none !important; 
+    padding-bottom: 5px !important; 
+    font-weight: 600 !important; 
+}
+.e9-a-col { 
+    flex: 1; 
+    text-align: center; 
+    border-right: 1px solid #f1f5f9; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 9px; 
+}
+.e9-a-col:last-child { border-right: none; }
+
+.e9-matrix-row { 
+    display: flex; 
+    border-bottom: 1px solid #f1f5f9; 
+    min-height: 40px !important; 
+}
+.e9-matrix-row-text { flex-direction: column !important; }
+.e9-matrix-row:hover { background-color: #f8fafc; }
+.e9-row-alt { background-color: #fafbfc; }
+
+/* Radio Circles */
+.e9-matrix-opt { 
+    cursor: pointer; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    width: 100%; 
+    height: 100%; 
+    position: relative; 
+}
+.e9-matrix-opt input { opacity: 0; position: absolute; }
+.e9-radio-dot { 
+    width: 18px; 
+    height: 18px; 
+    border: 2px solid #cbd5e0; 
+    border-radius: 50%; 
+    background: #fff; 
+}
+.e9-matrix-opt input:checked + .e9-radio-dot { 
+    border-color: var(--e9-accent); 
+    background: var(--e9-accent); 
+    box-shadow: inset 0 0 0 4px #fff; 
+}
+
+/* Open-ended Textareas & WYSIWYG */
+.e9-text-col-textarea { 
+    width: 100% !important; 
+    padding: 5px 15px 15px 15px !important; 
+    box-sizing: border-box !important; 
+}
+.e9-text-input, .e9-textarea { 
+    width: 100% !important; 
+    border: 1px solid #cbd5e0 !important; 
+    border-radius: 4px !important; 
+    padding: 10px !important; 
+    min-height: 80px; 
+    resize: vertical !important;
+}
+.e9-wysiwyg-content { 
+    width: 100% !important; 
+    padding: 15px !important; 
+    box-sizing: border-box !important; 
+    background: var(--e9-bg-alt) !important; 
+    border-radius: 8px !important; 
+    margin-bottom: 15px !important; 
+    font-size: 15px !important; 
+    line-height: 1.6 !important; 
+}
+
+/* ==========================================================================
+   7. Footer Navigation & Progress
+   ========================================================================== */
+.e9-nav-footer { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-top: 15px !important; 
+    padding-top: 12px; 
+    border-top: 1px solid #edf2f7; 
+}
+.e9-btn-wrap { display: flex; gap: 10px; }
+.e9-btn { 
+    padding: 8px 25px; 
+    border-radius: 4px; 
+    font-weight: 600; 
+    cursor: pointer; 
+    font-size: 13px; 
+}
+.e9-btn-prev { background: #fff; color: #444; border: 1px solid #cbd5e0; }
+.e9-btn-next, .e9-btn-submit { background: var(--e9-primary); color: #fff; border: none; }
+
+.e9-progress-wrap { display: flex; align-items: center; gap: 10px; color: #94a3b8; font-size: 11px; }
+.e9-progress-bar { width: 150px; height: 4px; background: #f1f5f9; border-radius: 10px; overflow: hidden; }
+.e9-progress-fill { height: 100%; background: var(--e9-accent); width: 0%; transition: width 0.3s; }
+
+/* ==========================================================================
+   8. Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 768px) {
+    .e9-matrix-header { display: none !important; }
+    .e9-matrix-row { flex-direction: column !important; padding: 15px 12px !important; gap: 5px !important; }
+    .e9-q-col { 
+        border-right: none !important; 
+        padding: 0 0 12px 0 !important; 
+        font-size: 14px !important; 
+        font-weight: 600 !important; 
+        line-height: 1.3 !important; 
+    }
+    .e9-a-col { 
+        flex-direction: row !important; 
+        justify-content: space-between !important; 
+        align-items: center !important; 
+        padding: 10px 5px !important; 
+        border-bottom: 1px solid #f1f5f9 !important; 
+        border-right: none !important; 
+        width: 100% !important; 
+        min-height: 40px !important; 
+    }
+    .e9-a-col:last-child { border-bottom: none !important; }
+    .e9-a-col::before { 
+        content: attr(data-label); 
+        font-weight: 500 !important; 
+        font-size: 13px !important; 
+        color: #475569 !important; 
+        display: block !important; 
+        text-align: left !important; 
+        white-space: nowrap !important; 
+    }
+    .e9-radio-dot { margin-left: auto !important; }
+}
+
+@media print {
+    .e9-no-print { display: none !important; }
+    .e9-public-report-container { box-shadow: none !important; border: none !important; padding: 0 !important; margin: 0 !important; max-width: 100% !important; }
+}
+
+/* ==========================================================================
+   9. Conditional Industry Themes (Healthcare & Law Firm)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Healthcare Theme (Mint Green & Deep Blue-Teal)
+   -------------------------------------------------------------------------- */
+.e9-theme-healthcare {
+    --e9-primary: #3b6b80;
+    --e9-accent: #5cd6a8;
+}
+
+/* Header styled as solid mint green background block with dark teal-blue text */
+.e9-theme-healthcare .e9-domain-header {
+    background: #5cd6a8 !important;
+    padding: 18px 24px !important;
+    border-radius: 6px !important;
+    margin-bottom: 24px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02) !important;
+}
+
+.e9-theme-healthcare .e9-domain-title {
+    color: #1a365d !important;
+    text-transform: uppercase !important;
+    font-size: 15px !important;
+    margin: 0 !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+}
+
+.e9-theme-healthcare .e9-domain-part-title {
+    color: #1a365d !important;
+    font-size: 11px !important;
+    opacity: 0.75 !important;
+    margin-bottom: 3px !important;
+    font-weight: 600 !important;
+}
+
+.e9-theme-healthcare .e9-domain-desc {
+    color: #1a365d !important;
+    opacity: 0.85 !important;
+    margin-top: 6px !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+}
+
+/* Input elements: mint-green border, deep blue-teal focus */
+.e9-theme-healthcare input, 
+.e9-theme-healthcare select, 
+.e9-theme-healthcare textarea {
+    border: 1px solid #5cd6a8 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.e9-theme-healthcare input:focus, 
+.e9-theme-healthcare select:focus, 
+.e9-theme-healthcare textarea:focus {
+    border-color: #3b6b80 !important;
+    box-shadow: 0 0 0 3px rgba(92, 214, 168, 0.25) !important;
+}
+
+/* Buttons styling */
+.e9-theme-healthcare .e9-btn-next,
+.e9-theme-healthcare .e9-btn-submit {
+    background: #3b6b80 !important;
+    color: #ffffff !important;
+    border: none !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.e9-theme-healthcare .e9-btn-next:hover,
+.e9-theme-healthcare .e9-btn-submit:hover {
+    background: #2a4e5e !important;
+}
+
+.e9-theme-healthcare .e9-btn-prev {
+    background: #ffffff !important;
+    color: #3b6b80 !important;
+    border: 1px solid #5cd6a8 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.e9-theme-healthcare .e9-btn-prev:hover {
+    background: #f0fdf4 !important;
+}
+
+/* --------------------------------------------------------------------------
+   Law Firm Theme (Prestigious Obsidian Black & Rich Gold)
+   -------------------------------------------------------------------------- */
+.e9-theme-law-firm {
+    --e9-primary: #111111;
+    --e9-accent: #d4af37;
+}
+
+/* Header styled as obsidian black background block with gold left accent border */
+.e9-theme-law-firm .e9-domain-header {
+    background: #111111 !important;
+    border-left: 4px solid #d4af37 !important;
+    padding: 18px 24px !important;
+    border-radius: 4px !important;
+    margin-bottom: 24px !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05) !important;
+}
+
+.e9-theme-law-firm .e9-domain-title {
+    color: #d4af37 !important;
+    text-transform: uppercase !important;
+    font-size: 15px !important;
+    margin: 0 !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+}
+
+.e9-theme-law-firm .e9-domain-part-title {
+    color: #ffffff !important;
+    font-size: 11px !important;
+    opacity: 0.75 !important;
+    margin-bottom: 3px !important;
+    font-weight: 600 !important;
+}
+
+.e9-theme-law-firm .e9-domain-desc {
+    color: #cccccc !important;
+    margin-top: 6px !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+}
+
+/* Input elements: dark border, rich gold focus */
+.e9-theme-law-firm input, 
+.e9-theme-law-firm select, 
+.e9-theme-law-firm textarea {
+    border: 1px solid #333333 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.e9-theme-law-firm input:focus, 
+.e9-theme-law-firm select:focus, 
+.e9-theme-law-firm textarea:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Buttons styling */
+.e9-theme-law-firm .e9-btn-next,
+.e9-theme-law-firm .e9-btn-submit {
+    background: #111111 !important;
+    color: #d4af37 !important;
+    border: 1px solid #d4af37 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.e9-theme-law-firm .e9-btn-next:hover,
+.e9-theme-law-firm .e9-btn-submit:hover {
+    background: #d4af37 !important;
+    color: #111111 !important;
+}
+
+.e9-theme-law-firm .e9-btn-prev {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #333333 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.e9-theme-law-firm .e9-btn-prev:hover {
+    background: #f5f5f5 !important;
+}
+
+/* ==========================================================================
+   Company Code Portal
+   ========================================================================== */
+.e9-company-code-portal {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    background: transparent;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: none;
+    font-family: inherit;
+}
+.e9-company-code-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.e9-company-code-header h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+}
+.e9-company-code-header p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+.e9-company-code-error {
+    background: #fee2e2;
+    border: 1px solid #f87171;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    color: #b91c1c;
+    text-align: center;
+}
+.e9-company-code-form-group {
+    margin-bottom: 16px;
+}
+.e9-company-code-form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 6px;
+}
+.e9-company-code-form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+.e9-company-code-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0f172a;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.e9-company-code-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+
+/* ==========================================================================
+   Auth Forms & Generic Notices
+   ========================================================================== */
+.e9-auth-form-container {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+}
+.e9-auth-form-title {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #1e293b;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+}
+.e9-auth-form-subtitle {
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.e9-form-group {
+    margin-bottom: 16px;
+}
+.e9-form-group-large {
+    margin-bottom: 24px;
+}
+.e9-form-label {
+    display: block;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+.e9-form-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+.e9-form-submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0f172a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.e9-form-submit-btn:hover {
+    background: #1e293b;
+}
+.e9-form-msg {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 14px;
+}
+.e9-form-footer {
+    margin-top: 24px;
+    text-align: center;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 16px;
+    font-size: 14px;
+    color: #64748b;
+}
+.e9-form-footer a {
+    color: #0f172a;
+    font-weight: 600;
+    text-decoration: underline;
+}
+.e9-form-footer-link {
+    color: #64748b;
+    text-decoration: underline;
+    font-size: 14px;
+}
+.e9-notice-finished {
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    text-align: center;
+}
+.e9-notice-finished h3 {
+    margin-top: 0;
+}
+.e9-results-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #0f172a;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+.e9-auth-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.e9-auth-separator {
+    color: #cbd5e1;
+    margin: 0 4px;
+}
+.e9-flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+.e9-flex-between .e9-form-label {
+    margin-bottom: 0;
+}
+.e9-msg-success {
+    color: #16a34a;
+    padding: 10px;
+    background: #dcfce7;
+    border-radius: 6px;
+}
+.e9-msg-error {
+    color: #dc2626;
+    padding: 10px;
+    background: #fee2e2;
+    border-radius: 6px;
+}
+
+/* ==========================================================================
+   10. Form Notices & Success States
+   ========================================================================== */
+.e9-notice-box {
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -2px rgba(0,0,0,0.05);
+}
+.e9-notice-icon-error {
+    width: 48px;
+    height: 48px;
+    background: #fee2e2;
+    color: #dc2626;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px auto;
+}
+.e9-notice-icon-success {
+    width: 48px;
+    height: 48px;
+    background: #dcfce7;
+    color: #16a34a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px auto;
+}
+.e9-notice-icon-svg {
+    width: 24px;
+    height: 24px;
+}
+.e9-notice-heading {
+    margin-top: 0;
+    color: #0f172a;
+    font-size: 20px;
+    font-weight: 700;
+}
+.e9-notice-text {
+    color: #64748b;
+    margin-bottom: 24px;
+}
+.e9-notice-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.e9-btn-dark {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    background: #0f172a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.2s ease-in-out;
+}
+.e9-btn-dark:hover {
+    background: #1e293b;
+    color: #ffffff;
+}
+.e9-btn-blue {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    background: #3b82f6;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.2s ease-in-out;
+}
+.e9-btn-blue:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+.e9-success-box {
+    text-align: center;
+    padding: 30px;
+}
+.e9-success-box .e9-btn-blue {
+    margin-top: 15px;
+}
